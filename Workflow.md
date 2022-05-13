@@ -2,7 +2,7 @@
 <br> 
 <img width="900" height="700" src="https://user-images.githubusercontent.com/83578464/143672309-49164190-b5d8-4609-8f04-4912f3c37ba3.jpg">
 <br> 
-<br> 
+<p>
 [플로우차트-식당선택to대기신청]
 <br> 
 <img src="https://user-images.githubusercontent.com/83578464/143672310-716ab9d9-f5fc-4d54-9867-4fb79a460221.jpg">
